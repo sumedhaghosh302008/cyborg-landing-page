@@ -1,9 +1,5 @@
 # NEURO//SYNTH — Cyborg-Themed Landing Page
 
-![HTML5](https://shields.io)
-![CSS3](https://shields.io)
-![JavaScript](https://shields.io)
-
 A responsive, futuristic cyborg-themed landing page built for the **Techfest IIT Bombay College Ambassador (CA) Program 2026**.
 
 ## Live Prototype
